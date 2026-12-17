@@ -35,7 +35,7 @@ case $city_choice in
         ;;
     3)
         city="湖北电信"
-        stream="rtp/239.69.1.40:9880"
+        stream="rtp/239.254.96.115:8664"
         url_fofa="https://fofa.info/result?qbase64=InVkcHh5IiAmJiByZWdpb249Iua5luWMlyIgJiYgb3JnPSJDaGluYW5ldCIgJiYgcHJvdG9jb2w9Imh0dHAi&page=1&page_size=20"
         ;;
     4)
@@ -60,7 +60,7 @@ case $city_choice in
         ;;
     10)
         city="四川电信"
-        stream="udp/239.93.0.169:5140"
+        stream="udp/239.94.0.59:5140"
         ;;
     11)
         city="山东电信"
@@ -84,7 +84,7 @@ case $city_choice in
         ;;
     16)
         city="上海电信"
-        stream="udp/239.45.3.146:5140"
+        stream="udp/233.18.204.224:5140"
         ;;
     17)
         city="福建电信"
